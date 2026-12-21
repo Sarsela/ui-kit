@@ -1,0 +1,17 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 8px 16px; border-radius: 8px; font-size: 14px; font-weight: 500;
+  cursor: pointer; border: 1px solid transparent; transition: 0.15s;
+}
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn--primary { background: var(--primary); color: #fff; }
+.btn--primary:hover:not(:disabled) { background: var(--primary-hover); }
+.btn--outline { background: #fff; border-color: var(--border); color: var(--text-main); }
+.btn--outline:hover:not(:disabled) { background: #f8fafc; }
+.btn--ghost { background: transparent; color: var(--text-muted); padding: 6px; }
+.btn--ghost:hover { color: var(--text-main); background: #f1f5f9; }
+.page-btn {
+  min-width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--border);
+  background: #fff; cursor: pointer; font-size: 14px;
+}
+

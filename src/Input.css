@@ -1,0 +1,6 @@
+.input {
+  height: 38px; padding: 0 12px; border-radius: 8px;
+  border: 1px solid var(--border); background: #fff;
+  font-size: 14px; color: var(--text-main); outline: none;
+}
+.input:focus { border-color: var(--primary); }

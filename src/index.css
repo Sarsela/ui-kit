@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-main);
+  overflow-x: auto;
+}
+
+:root {
+  --primary: #FF6400;
+  --primary-hover: #FF6400;
+  --bg-page: #11020a;
+  --bg-card: #1b1024;
+  --border: #e2e8f0;
+  --text-main: #294b83;
+  --text-muted: #050505;
+}
+
+html, body, #root {
+  height: 100%;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }

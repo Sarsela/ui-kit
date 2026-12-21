@@ -1,0 +1,14 @@
+.sidebar {
+  width: 240px;
+  background: #190531;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.sidebar__title { margin: 0 0 16px; }
+.sidebar__found { margin-top: auto; font-size: 13px; color: #94a3b8; }

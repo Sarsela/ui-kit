@@ -1,0 +1,7 @@
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.filters__search { flex: 1; min-width: 220px; }
